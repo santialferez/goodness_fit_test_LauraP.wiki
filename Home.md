@@ -58,7 +58,7 @@ El resultado para el descriptor de NC_ratio es: _h = 1, p = 5E-3_. Es decir, se 
 
 
 ***
-**Con todas estas pruebas se puede ver claramente que el descriptor de NC_ratio no presenta una distribución normal. **
+**Con todas estas pruebas se puede ver claramente que el descriptor de NC_ratio no presenta una distribución normal.**
 
 Ahora, esto es algo muy común para la gran mayoría de descriptores, debido a la gran variabilidad de muestras. Por ejemplo, para los primeros 20 descriptores (importantes), usando la prueba de _Anderson-Darling_, produce la siguiente tabla:
 
@@ -87,3 +87,37 @@ Ahora, esto es algo muy común para la gran mayoría de descriptores, debido a l
     'circularity_nuc'      1    0.0005
     'K_Homogeneity_cyt'    1    0.0005
 
+***
+La misma iteración anterior, pero solo para la entidad LLC, produce la siguiente tabla:
+
+          Feature          h        p     
+    ___________________    _    __________
+
+    'NCratio'              1        0.0005
+    'Perimeter_nuc'        1        0.0005
+    'EquivDiameter_cel'    1        0.0005
+    'C_kurtoPgra_cel'      0       0.60283
+    'B_Skewness_cel'       1        0.0005
+    'M_IMC1_cel'           1        0.0005
+    'B_Std_cel'            1        0.0005
+    'M_Entropy_cel'        1        0.0005
+    'G_Skewness_cel'       1        0.0005
+    'K_meanPgra_cyt'       1        0.0005
+    'B_Mean_nuc'           1        0.0005
+    'S_CluShade_cel'       1        0.0005
+    'M_Mean_cyt'           1        0.0005
+    'M_Homogeneity_cel'    1        0.0005
+    'S_Kurtosis_cel'       1        0.0005
+    'C_IMC1_nuc'           1        0.0005
+    'Hairiness'            1        0.0005
+    'S_Std_cel'            1    0.00056304
+    'circularity_nuc'      1        0.0005
+    'K_Homogeneity_cyt'    1        0.0005
+
+En otras palabras sólo el descriptor C_kurtoPgra_cel para la LLC tiene posiblemente una distribución normal. 
+
+El histograma para este descriptor resulta en:
+
+![](https://github.com/santialferez/goodness_fit_test_LauraP/blob/master/Docs/C_kurtoPgra_cel_histogram_only_for_CLL.png?raw=true)
+
+Lo cual evidentemente es presenta una forma gaussiana.
