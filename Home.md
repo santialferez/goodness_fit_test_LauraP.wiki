@@ -6,7 +6,7 @@ Si se realiza una gráfica del histograma de este descriptor, haciendo una super
 
  ![Histogram of the NC_ratio](https://github.com/santialferez/goodness_fit_test_LauraP/blob/master/Docs/%20NCratio_histogram.png?raw=true)
 
-En esta figura claramente se ve que no la distribución no tiene forma Gaussiana.
+En esta figura claramente se ve que la distribución no tiene forma Gaussiana.
 
 ## Pruebas de normalidad
 
@@ -120,4 +120,4 @@ El histograma para este descriptor resulta en:
 
 ![](https://github.com/santialferez/goodness_fit_test_LauraP/blob/master/Docs/C_kurtoPgra_cel_histogram_only_for_CLL.png?raw=true)
 
-Lo cual evidentemente es presenta una forma gaussiana.
+Lo cual evidentemente presenta una forma gaussiana.
