@@ -57,4 +57,7 @@ En matlab se realiza mediante:
 El resultado para el descriptor de NC_ratio es: _h = 1, p = 5E-3_. Es decir, se rechaza la hipótesis nula (que es una distribución normal).
 
 
+***
+**Con todas estas pruebas se puede ver claramente que el descriptor de NC_ratio no presenta una distribución normal. **
 
+Ahora, esto es algo muy común para la gran mayoría de descriptores, debido a la gran variabilidad de muestras
