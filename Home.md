@@ -10,7 +10,19 @@ En esta figura claramente se ve que no la distribución no tiene forma Gaussiana
 
 ## Pruebas de normalidad
 
+Las pruebas de decisión para la normalidad de la distribución, tienen como hipótesis nula de que los datos provienen de una distribución normal, contra la alternativa de que no provienen de esta distribución. La prueba genera dos valore: _h_ y _p_ (p-value). El resulta de _h_ es 1 si la prueba rechaza la hipótesis nula al 5% de significancia (se puede variar el nivel de significancia), o de lo contrario _h_ es cero.
+
+El p-value de las pruebas, es un valor escalar entre [0,1], donde _p_ es la probabilidad de observar una prueba estadística tan extrema como, o más extrema que, el valor observado bajo la hipótesis nula. Esto es, **valores pequeños de _p_ ponen en duda la validez de la hipótesis nula** (es decir, ponen en duda que la distribución sea normal). 
+
 ### One-sample Kolmogorov-Smirnov test
 
-Consiste en una prueba de decisión, para la hipótesis nula de que los datos provienen de una **distribución normal estandarizada**. 
+Lo más importante de esta prueba es que parte de que la **distribución normal está estandarizada**, es decir, que tiene media cero y desviación estándar igual a uno.
+
+En matlab se realiza mediante:
+
+```matlab
+[h,p] = kstest(x)
+```
+El resultado para el descriptor de NC_ratio es: _h = 1, p = 0_.
+
 
