@@ -23,6 +23,38 @@ En matlab se realiza mediante:
 ```matlab
 [h,p] = kstest(x)
 ```
-El resultado para el descriptor de NC_ratio es: _h = 1, p = 0_.
+El resultado para el descriptor de NC_ratio es: _h = 1, p = 0_. Es decir, se rechaza la hipótesis nula (que es una distribución normal).
+
+
+### Chi-square goodness-of-fit test
+
+En matlab se realiza mediante:
+
+```matlab
+[h,p] = chi2gof(x,'Nbins', 20)
+```
+Donde el _Nbins_ es el número de contenedores, que usualmente es 10, pero que los grados de libertad con este valor no eran suficientes.
+
+El resultado para el descriptor de NC_ratio es: _h = 1, p = 0_. Es decir, se rechaza la hipótesis nula (que es una distribución normal).
+
+### Anderson-Darling test
+
+En matlab se realiza mediante:
+
+```matlab
+[h,p] = adtest(x)
+```
+
+El resultado para el descriptor de NC_ratio es: _h = 1, p = 5E-4_. Es decir, se rechaza la hipótesis nula (que es una distribución normal).
+
+### Jarque-Bera test
+
+En matlab se realiza mediante:
+
+```matlab
+[h,p] = jbtest(x)
+```
+El resultado para el descriptor de NC_ratio es: _h = 1, p = 5E-3_. Es decir, se rechaza la hipótesis nula (que es una distribución normal).
+
 
 
