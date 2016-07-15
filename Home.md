@@ -121,3 +121,10 @@ El histograma para este descriptor resulta en:
 ![](https://github.com/santialferez/goodness_fit_test_LauraP/blob/master/Docs/C_kurtoPgra_cel_histogram_only_for_CLL.png?raw=true)
 
 Lo cual evidentemente presenta una forma gaussiana.
+
+
+Algunas referencias útiles:
+
+http://blog.minitab.com/blog/the-statistical-mentor/anderson-darling-ryan-joiner-or-kolmogorov-smirnov-which-normality-test-is-the-best
+
+http://blog.minitab.com/blog/the-statistical-mentor/normality-tests-and-rounding
