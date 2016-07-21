@@ -70,3 +70,5 @@ El resultado en Matlab produce una tabla:
 
 Donde también se muestra la siguiente tabla comparativa de las medias de los rangos:
 
+![means_ranks_dunnsidak](https://cloud.githubusercontent.com/assets/19431593/17008432/7fee5640-4ef1-11e6-9ba4-167735a335f8.png)
+
